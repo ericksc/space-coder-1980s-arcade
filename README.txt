@@ -1,14 +1,9 @@
-SPACE CODER — 1980s arcade art
+SPACE CODER — 1980s arcade art / RGBA edition
 
-Separate PNG files and ordered GIF storyboard previews. Original atlas sheets are retained. The PNG files preserve native source pixels and have opaque backgrounds; they are not all transparent sprites. The frames are storyboard crops, not a uniform registered animation sprite set. Some poses are helmeted and not visually gender-specific. Files are grouped by subject and named by visible state; art variants may differ in perspective or details. No text overlays were added in packaging.
+Main folders 00–07 preserve the original artwork, dimensions, and RGB pixels. All 372 still images are now RGBA PNGs. Existing alpha, if present, is retained; otherwise alpha is 255. Full scenes, portraits, and atlas backgrounds are intentionally preserved.
 
-01 detailed art: larger panels cut from four-panel source illustrations.
-02 astronauts: male and female portraits, expressions, poses and movement.
-03 rocket: vehicles, components, launch and repair sequences.
-04 station: modules, systems and repair sequences.
-05 mission preparation.
-06 tools and individual mechanical parts.
-07 backgrounds.
-00 source atlases.
+All 21 GIF previews have been replaced with RGBA animated PNG (.apng) files, preserving the original GIF frame images, frame timing, canvas sizes and looping. APNG has an 8-bit alpha channel; GIF does not.
 
-Manifest includes original crop bounds and dimensions. GIFs are previews using centered, padded original crops.
+08_transparent_sprites contains additional non-destructive, automatically masked versions of isolated objects, components, and astronaut poses/frames. The mask removes dark or slate backgrounds connected to image edges. These are provisional cutouts from source atlases: some border fragments, background pixels, or dark connected details may need manual cleanup. Full scenes and portraits are not background-removed. No resampling or redraw has been performed.
+
+The manifest lists image modes, alpha ranges, frame counts and source crops. The original RGB artwork is available in the main folders for any manual mask correction.
